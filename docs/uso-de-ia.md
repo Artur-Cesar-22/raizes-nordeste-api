@@ -1,20 +1,21 @@
-# Registro de uso de IA
+# Uso de IA no projeto
 
-## Objetivo
+## Por que utilizei IA?
 
-Registrar o uso de ferramentas de inteligência artificial durante o
-desenvolvimento do projeto, documentando suas contribuições.
+Durante o desenvolvimento do projeto Raízes do Nordeste, utilizei o Claude e o ChatGPT para me auxiliar em algumas etapas. A ideia é usar essas ferramentas para tirar dúvidas, entender melhor os conceitos de back-end e organizar o desenvolvimento do projeto.
 
-## Histórico de utilização
+## Registro de utilização
 
-| Data | Ferramenta | O que foi pedido | O que foi aproveitado |
+| Data | Ferramenta | Para que utilizei | O que aproveitei e fiz na prática |
 |---|---|---|---|
-| 02/12/2026 | Claude | Orientação sobre ambiente, Git e levantamento de requisitos | Explicações conceituais e comandos do laboratório |
-| 02/12/2026 | ChatGPT | Apoio no levantamento e revisão de requisitos | Atores, RFs, RNFs, decisões de modelagem e critérios de aceite |
-| | | | |
+| 02/12/2026 | Claude | Configuração do ambiente, dúvidas sobre Git e início dos requisitos. | Aproveitei as explicações e os comandos sugeridos. Fiz a configuração do ambiente, criei o laboratório, testei a API pelo Swagger e criei o repositório do projeto. |
+| 02/12/2026 | ChatGPT | Análise do estudo de caso e ajuda na elaboração dos requisitos. | Aproveitei sugestões de requisitos, atores, regras de negócio, critérios de aceite e organização do documento. Também discuti algumas situações, como a diferença entre um pagamento negado e uma falha no gateway. Ainda estou revisando os requisitos. |
+| 02/12/2026 | ChatGPT | Revisão dos requisitos e do registro de uso de IA. | A ferramenta apontou alguns pontos que faltavam nos requisitos e ajudou na redação deste arquivo. Também conferiu o histórico dos commits que enviei. |
 
-## Responsabilidade
+## Observações
 
-Todo conteúdo gerado por IA será analisado, revisado e validado
-pelo autor do projeto, que permanece responsável pelas decisões
-técnicas e pela implementação.
+Estou utilizando a IA como apoio durante o projeto, tanto para elaborar materiais quanto para entender melhor o que estou desenvolvendo. Algumas sugestões ainda precisam ser revisadas e comparadas com o roteiro da faculdade.
+
+Até o momento, os testes que fiz no Swagger foram no laboratório. Os requisitos do projeto Raízes do Nordeste ainda estão na fase de planejamento, ou seja, não significa que tudo já esteja funcionando.
+
+Conforme for avançando no projeto, vou atualizar este arquivo com as demais utilizações da IA, o que aproveitei e os testes que realizei.
