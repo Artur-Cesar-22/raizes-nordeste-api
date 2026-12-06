@@ -11,8 +11,11 @@ Durante o desenvolvimento do projeto Raízes do Nordeste, utilizei o Claude e o 
 | 02/12/2026 | Claude | Configuração do ambiente, dúvidas sobre Git e início dos requisitos. | Aproveitei as explicações e os comandos sugeridos. Fiz a configuração do ambiente, criei o laboratório, testei a API pelo Swagger e criei o repositório do projeto. |
 | 02/12/2026 | ChatGPT | Análise do estudo de caso e ajuda na elaboração dos requisitos. | Aproveitei sugestões de requisitos, atores, regras de negócio, critérios de aceite e organização do documento. Também discuti algumas situações, como a diferença entre um pagamento negado e uma falha no gateway. Ainda estou revisando os requisitos. |
 | 02/12/2026 | ChatGPT | Revisão dos requisitos e do registro de uso de IA. | A ferramenta apontou alguns pontos que faltavam nos requisitos e ajudou na redação deste arquivo. Também conferiu o histórico dos commits que enviei. |
-| 05/12/2026 | ChatGPT | Realizei exercícios para identificar as funcionalidades de cada ator e entender os relacionamentos de associação, include, extend e generalização. Construí o diagrama no Draw.io com base nas orientações recebidas. |
+| 05/12/2026 | ChatGPT | Exercícios e orientações sobre casos de uso e relacionamentos UML. | Realizei exercícios de associação, include, extend e generalização e construí o diagrama no Draw.io.|
 | 06/12/2026 | ChatGPT | Revisão do diagrama e dos requisitos do projeto. | Corrigi conexões, cores e relacionamentos. Revisei as regras de cancelamento e decidi deixar os cancelamentos manuais e estornos fora do MVP. Também realizei exercícios sobre as operações automáticas do sistema. |
+| 06/12/2026 | ChatGPT | Descrição textual do UC01. | Fiz exercícios sobre atores, pré e pós-condições, fluxo, exceções e regras de negócio. |
+| 06/12/2026 | ChatGPT | Complementação do diagrama de classes e revisão visual. | Montei a estrutura de classes e conexões no Draw.io e Enviei prints para receber feedback. |
+| 06/12/2026 | ChatGPT | Orientações para o DER e o diagrama de sequência. reaproveitei o diagrama de classes para o DER e construí o diagrama de sequência no Draw.io. Enviei prints para revisão das conexões, transações e bloco ALT. |
 
 ## Observações
 
