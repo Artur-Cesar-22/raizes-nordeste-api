@@ -59,7 +59,7 @@ No roteiro, gerente e administrador aparecem juntos, mas prefiro separar esses d
 | RF04 | Permitir que o cliente acumule pontos no programa de fidelização somente após a aprovação do pagamento e desde que possua consentimento ativo. | Caso – Seção 4 e Roteiro |
 | RF05 | Permitir que o cliente conceda e revogue o consentimento para utilização dos seus dados pessoais no programa de fidelização. | Caso – Seção 4 e complemento proposto |
 | RF09 | Permitir que o cliente resgate pontos acumulados para obter benefícios, desde que possua consentimento ativo e saldo suficiente. | Caso – Seção 4 e Roteiro |
-| RF10 | Permitir que o cliente solicite o cancelamento de seus pedidos, respeitando as regras de cancelamento. A operação deverá ser registrada para fins de auditoria. | Caso – Seção 3, Roteiro e decisão de modelagem |
+| RF10 | Permitir que o cliente cancele diretamente seus pedidos antes do início do preparo, com estorno caso já estejam pagos. Após o início do preparo e antes da entrega, deverá solicitar autorização ao gerente. Todas essas operações deverão ser registradas na auditoria. | Caso – Seção 3, Roteiro e decisão de modelagem |
 | RF11 | Permitir que o cliente use promoções e descontos para os quais tenha direito. | Caso – Seções 2 e 4 e Roteiro |
 
 Na seção 7, separei o que pretendo implementar primeiro do que ficará para depois.
@@ -142,7 +142,7 @@ Na seção 7, separei o que pretendo implementar primeiro do que ficará para de
 | DM09 – Padronização dos preços e produtos | A matriz cadastra os produtos e define os preços, inicialmente iguais para toda a rede. O gerente pode ativar ou desativar produtos na sua unidade, mas não pode cadastrar novos produtos nem mudar seus preços sozinho. |
 | DM10 – Cadastro de funcionários | O cliente pode criar sua própria conta. O gerente cadastra atendentes e cozinheiros da sua unidade. O administrador cadastra gerentes e administra os acessos da rede. |
 | DM11 – Código HTTP 422 | Vou usar HTTP 422 para dados inválidos enviados à API, seguindo o padrão do FastAPI. |
-| DM12 – Cancelamentos | Clientes e atendentes podem solicitar o cancelamento, mas cabe ao gerente autorizar conforme as regras da rede. Essas operações precisam ficar registradas na auditoria. |
+| DM12 – Cancelamentos | Decidi permitir que o cliente cancele seu pedido antes do início do preparo. Se o pedido já estiver pago, será necessário estornar o pagamento e devolver os produtos ao estoque. Após o início do preparo, o cancelamento precisará da autorização do gerente. O atendente poderá solicitar cancelamentos, respeitando suas permissões. Todas essas operações deverão ser registradas na auditoria. |
 | DM13 – Atualização dos pedidos | A cozinha inicia e finaliza o preparo. O atendente confirma a entrega do pedido ao cliente. |
 | DM14 – Multicanalidade | Todo pedido precisa ter um canal de origem registrado. Assim será possível consultar e filtrar as vendas por canal. |
 | DM15 – Controle de estoque | Ao criar o pedido, a API valida e reserva o estoque. A baixa definitiva acontece após a aprovação do pagamento. Se não houver estoque suficiente, o pedido não será criado e a API retorna HTTP 409. |
@@ -271,7 +271,7 @@ Usei três prioridades: alta para o que entra no MVP, média para o que pode ser
 | RF07 | Alta | Cadastro de cliente; perfis internos iniciais por seed, sem permitir autoatribuição de privilégios. |
 | RF08 | Alta | Login por token e verificação de permissões. |
 | RF09 | Baixa | Resgate de pontos como proposta. |
-| RF10 | Média | Solicitação manual de cancelamento como evolução; expiração automática de pedido não pago no RF31. |
+| RF10 | Média | Cancelamento direto, solicitação de cancelamento e estorno de pagamento ficam para uma versão futura.|
 | RF11 | Baixa | Promoções como proposta. |
 | RF12 | Alta | Cardápio e disponibilidade da unidade do atendente. |
 | RF13 | Alta | Registro de pedido pelo atendente com canal BALCAO. |
