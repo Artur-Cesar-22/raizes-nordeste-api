@@ -16,6 +16,7 @@ Durante o desenvolvimento do projeto Raízes do Nordeste, utilizei o Claude e o 
 | 06/12/2026 | ChatGPT | Descrição textual do UC01. | Fiz exercícios sobre atores, pré e pós-condições, fluxo, exceções e regras de negócio. |
 | 06/12/2026 | ChatGPT | Complementação do diagrama de classes e revisão visual. | Montei a estrutura de classes e conexões no Draw.io e Enviei prints para receber feedback. |
 | 06/12/2026 | ChatGPT | Orientações para o DER e o diagrama de sequência. reaproveitei o diagrama de classes para o DER e construí o diagrama de sequência no Draw.io. Enviei prints para revisão das conexões, transações e bloco ALT. |
+| 07/12/2026 | ChatGPT | Estudo da arquitetura em camadas e ajuda na configuração do ambiente virtual, dependências e banco de dados. Também realizei exercícios sobre os conceitos estudados. |
 
 ## Observações
 
