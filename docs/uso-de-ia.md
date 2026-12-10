@@ -17,12 +17,11 @@ Durante o desenvolvimento do projeto Raízes do Nordeste, utilizei o Claude e o 
 | 06/12/2026 | ChatGPT | Complementação do diagrama de classes e revisão visual. | Montei a estrutura de classes e conexões no Draw.io e Enviei prints para receber feedback. |
 | 06/12/2026 | ChatGPT | Orientações para o DER e o diagrama de sequência. reaproveitei o diagrama de classes para o DER e construí o diagrama de sequência no Draw.io. Enviei prints para revisão das conexões, transações e bloco ALT. |
 | 07/12/2026 | ChatGPT | Estudo da arquitetura em camadas e ajuda na configuração do ambiente virtual, dependências e banco de dados. Também realizei exercícios sobre os conceitos estudados. |
+| 09/12/2026 | ChatGPT | Ajuda na construção do seed e validação das dependências. Também foram realizados os testes com pytest.|
 
 ## Observações
 
-Estou utilizando a IA como apoio durante o projeto, tanto para elaborar materiais quanto para entender melhor o que estou desenvolvendo. Algumas sugestões ainda precisam ser revisadas e comparadas com o roteiro da faculdade.
-
-Até o momento, os testes que fiz no Swagger foram no laboratório. Os requisitos do projeto Raízes do Nordeste ainda estão na fase de planejamento.
+Estou utilizando a IA como apoio durante o projeto, tanto para elaborar materiais quanto para entender melhor o que estou desenvolvendo. 
 
 Conforme for avançando no projeto, vou atualizar este arquivo com as demais utilizações da IA, o que aproveitei e os testes que realizei.
 
