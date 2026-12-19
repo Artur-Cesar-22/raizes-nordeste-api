@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Página-1" id="e5DckmVnniz2vhsmBiov">
-    <mxGraphModel dx="1738" dy="1212" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2545" dy="2021" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -8,7 +8,7 @@
           <mxGeometry height="394" width="730" x="-286" y="590" as="geometry" />
         </mxCell>
         <mxCell id="IOft0Nse93q2hbfFxvA9-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#000000,#FFFFFF);strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=light-dark(#FFFFFF,#FFFFFF);dashed=1;align=left;verticalAlign=top;" value="Transação única" vertex="1">
-          <mxGeometry height="95" width="514" x="-112" y="266" as="geometry" />
+          <mxGeometry height="236" width="514" x="-112" y="125" as="geometry" />
         </mxCell>
         <mxCell id="IOft0Nse93q2hbfFxvA9-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};strokeColor=#D5DAE1;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F7F8FA;" value="&lt;div&gt;Cliente /&lt;/div&gt;&lt;div&gt;Atendente&lt;/div&gt;" vertex="1">
           <mxGeometry height="1158" width="100" x="-333" y="-105" as="geometry" />
@@ -41,7 +41,7 @@
         </mxCell>
         <mxCell id="IOft0Nse93q2hbfFxvA9-9" connectable="0" parent="IOft0Nse93q2hbfFxvA9-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="2. Validar dados e permissões" vertex="1">
           <mxGeometry relative="1" x="-0.3029" as="geometry">
-            <mxPoint x="250" y="94" as="offset" />
+            <mxPoint x="263" y="94" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="IOft0Nse93q2hbfFxvA9-11" connectable="0" parent="IOft0Nse93q2hbfFxvA9-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="3. Consultar disponibilidade" vertex="1">
@@ -54,19 +54,19 @@
             <mxPoint x="350" y="195" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="IOft0Nse93q2hbfFxvA9-16" connectable="0" parent="IOft0Nse93q2hbfFxvA9-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="5. Calcular valor total" vertex="1">
+        <mxCell id="IOft0Nse93q2hbfFxvA9-16" connectable="0" parent="IOft0Nse93q2hbfFxvA9-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="5. Revalidar e reservar estoque" vertex="1">
           <mxGeometry relative="1" x="-0.3029" as="geometry">
-            <mxPoint x="257" y="267" as="offset" />
+            <mxPoint x="346" y="236" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="IOft0Nse93q2hbfFxvA9-18" connectable="0" parent="IOft0Nse93q2hbfFxvA9-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="6. Registrar pedido" vertex="1">
+        <mxCell id="IOft0Nse93q2hbfFxvA9-18" connectable="0" parent="IOft0Nse93q2hbfFxvA9-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="6. Calcular valor total" vertex="1">
           <mxGeometry relative="1" x="-0.3029" as="geometry">
-            <mxPoint x="253" y="310" as="offset" />
+            <mxPoint x="260" y="291" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="IOft0Nse93q2hbfFxvA9-20" connectable="0" parent="IOft0Nse93q2hbfFxvA9-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="7. Revalidar e reservar estoque" vertex="1">
+        <mxCell id="IOft0Nse93q2hbfFxvA9-20" connectable="0" parent="IOft0Nse93q2hbfFxvA9-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="7. Registrar pedido e itens" vertex="1">
           <mxGeometry relative="1" x="-0.3029" as="geometry">
-            <mxPoint x="344" y="355" as="offset" />
+            <mxPoint x="237" y="364" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="IOft0Nse93q2hbfFxvA9-22" connectable="0" parent="IOft0Nse93q2hbfFxvA9-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="8. HTTP 201" vertex="1">
@@ -74,13 +74,14 @@
             <mxPoint x="24" y="402" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="IOft0Nse93q2hbfFxvA9-8" edge="1" parent="1" source="IOft0Nse93q2hbfFxvA9-2" style="edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;exitX=0.508;exitY=0.206;exitDx=0;exitDy=0;exitPerimeter=0;innerLoopWaypoints=1;" target="IOft0Nse93q2hbfFxvA9-2" value="">
-          <mxGeometry relative="1" width="120" x="0.1037" as="geometry">
-            <Array as="points">
-              <mxPoint x="-75.2" y="4.3" />
-              <mxPoint x="-36.9" y="4.3" />
-              <mxPoint x="-36.9" y="130.1" />
-            </Array>
+        <mxCell id="aa3J0WAOey9lh3s8usLx-2" connectable="0" parent="IOft0Nse93q2hbfFxvA9-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="10. Validar status e permissões" vertex="1">
+          <mxGeometry relative="1" x="-0.3029" as="geometry">
+            <mxPoint x="282" y="498" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IOft0Nse93q2hbfFxvA9-8" edge="1" parent="1" source="IOft0Nse93q2hbfFxvA9-2" style="edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;innerLoopWaypoints=1;" target="IOft0Nse93q2hbfFxvA9-2" value="">
+          <mxGeometry relative="1" width="120" x="0.2167" as="geometry">
+            <Array as="points" />
             <mxPoint x="-77" y="-2" as="sourcePoint" />
             <mxPoint x="43" y="-2" as="targetPoint" />
           </mxGeometry>
@@ -103,34 +104,24 @@
             <mxPoint x="95" y="136" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="IOft0Nse93q2hbfFxvA9-15" edge="1" parent="1" source="IOft0Nse93q2hbfFxvA9-2" style="edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;innerLoopWaypoints=1;" target="IOft0Nse93q2hbfFxvA9-2" value="">
-          <mxGeometry relative="1" width="120" x="0.0196" as="geometry">
+        <mxCell id="IOft0Nse93q2hbfFxvA9-15" edge="1" parent="1" source="IOft0Nse93q2hbfFxvA9-2" style="edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;innerLoopWaypoints=1;" target="IOft0Nse93q2hbfFxvA9-4" value="">
+          <mxGeometry relative="1" width="120" x="-0.6247" as="geometry">
             <Array as="points">
-              <mxPoint x="-73.9" y="221.3" />
-              <mxPoint x="-73.9" y="222.4" />
-              <mxPoint x="-9.7" y="222.4" />
-              <mxPoint x="-9.7" y="262.8" />
+              <mxPoint x="182.56" y="222.4" />
+              <mxPoint x="182.56" y="222.4" />
             </Array>
             <mxPoint x="-79.99999999999973" y="221.346" as="sourcePoint" />
             <mxPoint x="-79.09999999999987" y="262.7629999999999" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="IOft0Nse93q2hbfFxvA9-17" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" value="">
-          <mxGeometry relative="1" width="120" x="-0.2476" as="geometry">
+        <mxCell id="IOft0Nse93q2hbfFxvA9-17" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" value="">
+          <mxGeometry relative="1" width="120" x="0.185" as="geometry">
             <Array as="points">
-              <mxPoint x="21.31" y="294" />
+              <mxPoint x="-6" y="246" />
+              <mxPoint x="-6" y="284.4" />
             </Array>
-            <mxPoint x="-76" y="294" as="sourcePoint" />
-            <mxPoint x="134" y="294" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="IOft0Nse93q2hbfFxvA9-19" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;labelBackgroundColor=#003366;" target="IOft0Nse93q2hbfFxvA9-4" value="">
-          <mxGeometry relative="1" width="120" as="geometry">
-            <Array as="points">
-              <mxPoint x="135.69" y="339" />
-            </Array>
-            <mxPoint x="-76.5" y="339.00000000000006" as="sourcePoint" />
-            <mxPoint x="351.5000000000002" y="339.00000000000006" as="targetPoint" />
+            <mxPoint x="-76" y="246" as="sourcePoint" />
+            <mxPoint x="-76.5" y="284.4000000000001" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="IOft0Nse93q2hbfFxvA9-21" edge="1" parent="1" source="IOft0Nse93q2hbfFxvA9-2" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;dashed=1;" value="">
@@ -154,15 +145,15 @@
             <mxPoint x="-164" y="454" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="IOft0Nse93q2hbfFxvA9-27" edge="1" parent="1" source="IOft0Nse93q2hbfFxvA9-2" style="edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="IOft0Nse93q2hbfFxvA9-2" value="10. Validar status e permissões">
+        <mxCell id="IOft0Nse93q2hbfFxvA9-27" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" value="">
           <mxGeometry relative="1" width="120" y="81" as="geometry">
             <mxPoint as="offset" />
             <Array as="points">
-              <mxPoint x="-25.4" y="464" />
-              <mxPoint x="-25.4" y="484" />
+              <mxPoint x="-25.4" y="60" />
+              <mxPoint x="-25.4" y="80" />
             </Array>
-            <mxPoint x="-77" y="486" as="sourcePoint" />
-            <mxPoint x="-127.5" y="533.72" as="targetPoint" />
+            <mxPoint x="-76.5" y="60" as="sourcePoint" />
+            <mxPoint x="-76.5" y="80" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="IOft0Nse93q2hbfFxvA9-28" edge="1" parent="1" source="IOft0Nse93q2hbfFxvA9-2" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" value="11. Processar pagamento">
@@ -192,25 +183,25 @@
         <mxCell id="IOft0Nse93q2hbfFxvA9-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=9;fontColor=#1B1F24;" value="PAGAMENTO_NEGADO" vertex="1">
           <mxGeometry height="30" width="60" x="1" y="763" as="geometry" />
         </mxCell>
-        <mxCell id="IOft0Nse93q2hbfFxvA9-32" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" value="14. Efetivar baixa do estoque">
+        <mxCell id="IOft0Nse93q2hbfFxvA9-32" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" value="15. Efetivar baixa do estoque">
           <mxGeometry relative="1" width="120" x="-0.0058" y="8" as="geometry">
             <mxPoint as="offset" />
             <Array as="points">
-              <mxPoint x="4.75" y="646" />
+              <mxPoint x="4.75" y="689" />
             </Array>
-            <mxPoint x="-76" y="646" as="sourcePoint" />
-            <mxPoint x="352.5000000000002" y="646" as="targetPoint" />
+            <mxPoint x="-76" y="689" as="sourcePoint" />
+            <mxPoint x="352.5000000000002" y="689" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="IOft0Nse93q2hbfFxvA9-33" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" value="15. Registrar pagamento e auditoria">
+        <mxCell id="IOft0Nse93q2hbfFxvA9-33" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" value="14. Registrar pagamento e auditoria">
           <mxGeometry relative="1" width="120" x="-0.0207" y="94" as="geometry">
             <mxPoint as="offset" />
             <Array as="points">
-              <mxPoint x="-26" y="658" />
-              <mxPoint x="-26" y="696.1" />
+              <mxPoint x="-26" y="631" />
+              <mxPoint x="-26" y="669.1" />
             </Array>
-            <mxPoint x="-76.89999999999978" y="658" as="sourcePoint" />
-            <mxPoint x="-76.89999999999978" y="696.0999999999999" as="targetPoint" />
+            <mxPoint x="-76.89999999999978" y="631" as="sourcePoint" />
+            <mxPoint x="-76.89999999999978" y="669.0999999999999" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="IOft0Nse93q2hbfFxvA9-34" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;dashed=1;" value="16. Retornar aprovação">
@@ -232,26 +223,26 @@
         <mxCell id="IOft0Nse93q2hbfFxvA9-38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=9;fontColor=#1B1F24;" value="PAGAMENTO_APROVADO" vertex="1">
           <mxGeometry height="30" width="60" x="1" y="601" as="geometry" />
         </mxCell>
-        <mxCell id="IOft0Nse93q2hbfFxvA9-39" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="IOft0Nse93q2hbfFxvA9-4" value="18. Liberar reserva">
+        <mxCell id="IOft0Nse93q2hbfFxvA9-39" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" value="19. Liberar reserva">
           <mxGeometry relative="1" width="120" x="-0.0151" y="9" as="geometry">
             <mxPoint as="offset" />
             <Array as="points" />
-            <mxPoint x="-76" y="826" as="sourcePoint" />
-            <mxPoint x="44" y="826" as="targetPoint" />
+            <mxPoint x="-76" y="867" as="sourcePoint" />
+            <mxPoint x="351.5" y="867" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="IOft0Nse93q2hbfFxvA9-40" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" value="19. Registrar pagamento e auditoria">
+        <mxCell id="IOft0Nse93q2hbfFxvA9-40" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" value="18. Registrar pagamento e auditoria">
           <mxGeometry relative="1" width="120" x="-0.0207" y="94" as="geometry">
             <mxPoint as="offset" />
             <Array as="points">
-              <mxPoint x="-26" y="851" />
-              <mxPoint x="-26" y="889.1" />
+              <mxPoint x="-26" y="796" />
+              <mxPoint x="-26" y="834.1" />
             </Array>
-            <mxPoint x="-76.89999999999978" y="851" as="sourcePoint" />
-            <mxPoint x="-76.89999999999978" y="889.0999999999999" as="targetPoint" />
+            <mxPoint x="-76.89999999999978" y="796" as="sourcePoint" />
+            <mxPoint x="-76.89999999999978" y="834.0999999999999" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="IOft0Nse93q2hbfFxvA9-41" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;dashed=1;" value="20. Negação">
+        <mxCell id="IOft0Nse93q2hbfFxvA9-41" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;dashed=1;" value="20. Retornar negativa">
           <mxGeometry relative="1" width="120" x="0.0413" y="-10" as="geometry">
             <mxPoint as="offset" />
             <Array as="points" />
@@ -273,6 +264,14 @@
         </mxCell>
         <mxCell id="IOft0Nse93q2hbfFxvA9-46" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="&lt;strong&gt;DIAGRAMA DE SEQUÊNCIA — CRIAÇÃO DO PEDIDO E PAGAMENTO&lt;/strong&gt;" vertex="1">
           <mxGeometry height="30" width="747" x="-228.5" y="-178" as="geometry" />
+        </mxCell>
+        <mxCell id="aa3J0WAOey9lh3s8usLx-3" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="IOft0Nse93q2hbfFxvA9-3" value="">
+          <mxGeometry relative="1" width="120" x="-0.0309" y="8" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points" />
+            <mxPoint x="-77" y="348.0000000000002" as="sourcePoint" />
+            <mxPoint x="133.50000000000023" y="348" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>

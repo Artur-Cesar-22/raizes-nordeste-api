@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" pages="2">
   <diagram name="01 - Operacional" id="operacional-raizes">
-    <mxGraphModel dx="928" dy="563" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1400" pageHeight="960" background="#FFFFFF" math="0" shadow="0">
+    <mxGraphModel dx="1914" dy="1676" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1400" pageHeight="960" background="#FFFFFF" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -156,6 +156,13 @@
         </mxCell>
         <mxCell id="eFqOmCPbzupphPMEaXP9-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;labelPerimeter=1;strokeColor=#222222;strokeWidth=1.7;fontSize=13;fontColor=#1B1F24;fillColor=#FFFFFF;" value="CLIENTE" vertex="1">
           <mxGeometry height="105" width="65" x="30" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="AQPHsSTkJjGAEGP7i6nL-1" edge="1" parent="1" source="tzuFif_Sl2tUARUTAsVo-26" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=1;entryDx=0;entryDy=0;strokeColor=#000000;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;" target="tzuFif_Sl2tUARUTAsVo-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="410" y="600" />
+            </Array>
+          </mxGeometry>
         </mxCell>
         <mxCell id="tzuFif_Sl2tUARUTAsVo-26" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;labelPerimeter=1;strokeColor=#222222;strokeWidth=1.7;fontSize=13;fontColor=#1B1F24;fillColor=#FFFFFF;" value="ATENDENTE" vertex="1">
           <mxGeometry height="105" width="65" x="30" y="650" as="geometry" />
@@ -347,7 +354,7 @@
         <mxCell id="tzuFif_Sl2tUARUTAsVo-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=13;fontColor=#1B1F24;" value="Funcionalidade futura (fora do MVP)" vertex="1">
           <mxGeometry height="28" width="420" x="664" y="870" as="geometry" />
         </mxCell>
-        <mxCell id="note-admin-auth" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=12;fontColor=#475569;" value="Autenticar-se é o mesmo caso de uso da visão operacional, apresentado novamente para facilitar a leitura." vertex="1">
+        <mxCell id="note-admin-auth" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=12;fontColor=#475569;" value="Autenticar-se e Consultar pedidos da unidade são os mesmos casos de uso da visão operacional, apresentados novamente para facilitar a leitura. O GERENTE consulta apenas pedidos e estoque da própria unidade." vertex="1">
           <mxGeometry height="28" width="1080" x="160" y="900" as="geometry" />
         </mxCell>
         <mxCell id="uk5FkOfutV-Uf6STy9wJ-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#58739C;strokeWidth=1.4;fontSize=14;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Controlar estoque" vertex="1">
@@ -361,6 +368,12 @@
         </mxCell>
         <mxCell id="uk5FkOfutV-Uf6STy9wJ-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#8A6820;strokeWidth=1.4;fontSize=14;fontColor=#1B1F24;fillColor=#FFD966;" value="Autorizar desconto" vertex="1">
           <mxGeometry height="58" width="210" x="225" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="gerente-consultar-pedidos" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#58739C;strokeWidth=1.4;fontSize=14;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Consultar pedidos da unidade" vertex="1">
+          <mxGeometry height="58" width="210" x="225" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="gerente-consultar-pedidos-edge" edge="1" parent="1" source="-fPRTs1flNeBtRt5UbFK-3" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#000000;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;" target="gerente-consultar-pedidos">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="0DOPJIBuBYgk5sTPgkKa-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#8A6820;strokeWidth=1.4;fontSize=14;fontColor=#1B1F24;fillColor=#FFD966;" value="Gerenciar unidades" vertex="1">
           <mxGeometry height="58" width="210" x="970" y="155" as="geometry" />

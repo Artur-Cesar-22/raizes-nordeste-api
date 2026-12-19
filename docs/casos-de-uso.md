@@ -12,7 +12,7 @@ RF02, RF08, RF13, RF31 e RF32.
 
 ### Objetivo
 
-Permitir que o cliente ou atendente realize um pedido no sistema, selecionando os produtos e suas respectivas quantidades. Após a confirmação e o registro do pedido, seu status será AGUARDANDO_PAGAMENTO.
+O cliente ou o atendente confirma a compra. A API calcula o total, reserva os produtos da unidade e cria o pedido com o status `AGUARDANDO_PAGAMENTO`.
 
 ### Pré-condições
 
@@ -33,12 +33,13 @@ Permitir que o cliente ou atendente realize um pedido no sistema, selecionando o
 
 ### Fluxo principal
 
-1. O usuário seleciona a unidade, os produtos e as quantidades e envia o pedido confirmado com o canal de origem obrigatório.
-2. A API valida a autenticação, as permissões, os dados e o canal de origem.
-3. A API consulta a disponibilidade dos produtos na unidade.
-4. A API calcula o valor total com os preços cadastrados no catálogo.
-5. Em uma única transação, a API revalida o estoque, registra o pedido com status AGUARDANDO_PAGAMENTO, reserva as quantidades solicitadas e registra a auditoria.
-6. A API retorna HTTP 201 com o identificador, o canal, o status e o valor total do pedido.
+1. O usuário escolhe a unidade, os produtos e as quantidades. Ao confirmar o pedido, informa o canal de origem.
+2. A API valida a autenticação, as permissões e os dados enviados.
+3. A API inicia uma transação e consulta a disponibilidade dos produtos na unidade.
+4. Para cada item, a API confere o saldo e reserva a quantidade solicitada.
+5. A API calcula o valor total com os preços do catálogo.
+6. A API registra o pedido com o status `AGUARDANDO_PAGAMENTO`, grava os itens e registra a criação e as reservas na auditoria.
+7. A API confirma a transação e retorna HTTP 201 com o identificador, o canal, o status e o valor total do pedido.
 
 ### Fluxos alternativos
 
@@ -65,7 +66,7 @@ Antes de enviar o pedido, o usuário pode alterar os produtos e suas quantidades
 | Quantidade inválida | HTTP 422 |
 | Erro interno inesperado | HTTP 500 |
 
-Caso ocorra uma falha durante a transação de criação do pedido, o sistema não deverá deixar pedidos ou reservas de estoque parcialmente registrados.
+Se faltar um produto depois que outro item já tiver sido reservado, a API desfaz a transação inteira. Nenhum item desse pedido fica reservado.
 
 ### Regras de negócio
 
@@ -84,8 +85,8 @@ Caso ocorra uma falha durante a transação de criação do pedido, o sistema n�
 
 ### Observações
 
-A baixa definitiva do estoque acontecerá somente após a aprovação do pagamento. Na negativa definitiva, a reserva será liberada. Cada pedido terá no máximo um registro de pagamento. A expiração automática, a conciliação e as retentativas avançadas ficam para evolução; pedidos abandonados poderão manter estoque reservado no MVP.
+O pagamento é uma operação separada. A aprovação reduz o saldo total e a reserva. A negativa libera apenas a reserva do pedido. Se o gateway falhar, o pedido continua em `AGUARDANDO_PAGAMENTO` e mantém a reserva. Cada pedido admite no máximo um pagamento registrado.
 
-As funcionalidades de utilização de promoções, resgate de pontos e cancelamento manual estão previstas no diagrama de casos de uso, mas não serão implementadas no MVP.
+O MVP não inclui expiração automática da reserva, nova tentativa após negativa, conciliação, promoções, resgate de pontos ou cancelamento manual. Um pedido abandonado pode continuar com estoque reservado.
 
-O pagamento e o preparo do pedido serão tratados separadamente, conforme a matriz de transições do documento de requisitos. O diagrama de sequência representa os fluxos de criação e pagamento; a auditoria da criação integra a mesma transação, embora não tenha uma mensagem própria no desenho.
+O [diagrama de sequência](diagramas/diagrama-de-sequencia.png) mostra a criação e o pagamento. A gravação da auditoria faz parte da transação de criação. As etapas de preparo e entrega estão na seção 7.3 dos [requisitos](requisitos.md).
