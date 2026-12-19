@@ -27,7 +27,7 @@
 
 > Trabalho acadêmico apresentado à disciplina de [PREENCHER: NOME DA DISCIPLINA] do curso de [PREENCHER: NOME DO CURSO] da [PREENCHER: NOME DA INSTITUIÇÃO], como requisito parcial de avaliação prática de desenvolvimento Back-End.  
 > **Tutor(a) / Orientador(a):** [PREENCHER: NOME DO TUTOR/ORIENTADOR]  
-> **Repositório público** — [PREENCHER COM A URL PÚBLICA DO REPOSITÓRIO]
+> **Repositório público** — [https://github.com/Artur-Cesar-22/raizes-nordeste-api](https://github.com/Artur-Cesar-22/raizes-nordeste-api)
 
 **[PREENCHER: CIDADE – UF]**  
 **[PREENCHER: ANO DE ENTREGA]**

@@ -2,7 +2,7 @@
 
 A API registra pedidos da rede Raízes do Nordeste, controla o estoque de cada unidade e acompanha o pedido até a entrega. O pagamento é simulado. É possível testar o fluxo completo pelo Swagger ou pelo Postman.
 
-**Repositório público** — [PREENCHER COM A URL PÚBLICA DO REPOSITÓRIO]
+**Repositório público** — [https://github.com/Artur-Cesar-22/raizes-nordeste-api](https://github.com/Artur-Cesar-22/raizes-nordeste-api)
 
 ---
 
