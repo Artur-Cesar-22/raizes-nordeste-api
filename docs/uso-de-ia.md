@@ -58,6 +58,21 @@ Durante o desenvolvimento do projeto Raízes do Nordeste, utilizei o Claude e o 
 - Realizei as propostas dos contratos da API com ajuda do ChatGPT, considerando os requisitos e as decisões anteriores do projeto.
 - Fiz a alteração de algumas propostas com base nas dicas técnicas e solicitei alterações na organização e formatação do documento.
 
+### 17/12/2026 - 18/12/2026
+
+**ChatGPT e Antigravity**
+
+- Pedi ajuda para entender como montar o MVP a partir dos modelos e do seed que eu já tinha no projeto. O ChatGPT gerou uma versão de referência e o Antigravity gerou e ajustou partes do código e dos testes.
+- Rodei a API no meu computador, conferi as rotas no Swagger e fiz os testes pelo Postman. Uma das coisas que quis conferir foi se, ao negar o pagamento de um pedido, o sistema liberava só os produtos daquele pedido. Comparei o estoque antes e depois e vi que a reserva do outro pedido continuou lá.
+
+### 19/12/2026
+
+**ChatGPT e Antigravity**
+
+- Usei o Antigravity para integrar os arquivos ao meu repositório. Conferi as dependências e rodei novamente o pytest. Os 41 testes passaram.
+- Pedi ajuda ao ChatGPT para identificar possíveis erros no código e conferir se o que estava nos documentos batia com o funcionamento da API. Percebi, por exemplo, que faltava ligar o atendente ao pagamento no diagrama de casos de uso. Fiz esse ajuste no Draw.io e corrigi a ordem da reserva de estoque no diagrama de sequência.
+- Atualizei a descrição do UC01 e acrescentei o código 503 nos contratos da API. Também pedi ao ChatGPT que revisasse a redação e a formatação dos documentos, inclusive deste registro.
+
 ## Observações
 
 Estou utilizando a IA como apoio durante o projeto, tanto para elaborar materiais quanto para entender melhor o que estou desenvolvendo.
