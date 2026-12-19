@@ -2,11 +2,12 @@ from argon2 import PasswordHasher
 from getpass import getpass
 from decimal import Decimal
 from sqlalchemy import select
-from app.infrastructure.database import SessionLocal
+from app.infrastructure.database import SessionLocal, criar_tabelas
 from app.infrastructure.models import Unidade, Produto, Usuario, Estoque
 
 
-def executar_seed():
+def executar_seed(senha_padrao: str | None = None):
+    criar_tabelas()
     with SessionLocal() as session:
 
         unidade_natal = session.scalar(select(Unidade).where(Unidade.cidade == "Natal"))
@@ -49,7 +50,7 @@ def executar_seed():
         ]
 
         hasher = PasswordHasher()
-        senha_teste = None
+        senha_teste = senha_padrao
 
         for nome, email, perfil, unidade_id in usuarios:
             usuario = session.scalar(select(Usuario).where(Usuario.email == email))
@@ -57,7 +58,12 @@ def executar_seed():
             if usuario is None:
 
                 if senha_teste is None:
-                    senha_teste = getpass("Informe uma senha para os usuarios de teste: ")
+                    while True:
+                        candidata = getpass("Informe uma senha para os usuarios de teste (8 a 128 caracteres): ")
+                        if 8 <= len(candidata) <= 128:
+                            senha_teste = candidata
+                            break
+                        print("A senha deve ter entre 8 e 128 caracteres.")
 
                 usuario = Usuario(nome=nome, email=email, senha_hash=hasher.hash(senha_teste),
                                   perfil=perfil, unidade_id=unidade_id)
